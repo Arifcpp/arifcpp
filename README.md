@@ -1,7 +1,7 @@
 <h1 align="center">Hi 👋, I'm Arif</h1>
 
 <h3 align="center">Software and technology enthusiast.</h3>
-
+<!--
 ### Connect :
 <p align="left">
   <!--<a href="https://www.linkedin.com/in/arif-%C9%99mirov-bb5613389/" target="_blank"> -->
@@ -12,7 +12,7 @@
   </a>
 </p> -->
 
-
+<!--
 ### Tools and Technologies I'm Interested In:
 <p align="left">
   <a href="https://isocpp.org/" target="_blank"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cplusplus/cplusplus-original.svg" width="48" height="48" alt="C++"/></a>
@@ -24,11 +24,12 @@
   <!--<a href="https://developer.mozilla.org/en-US/docs/Web/HTML" target="_blank"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" width="48" height="48" alt="HTML5"/></a>-->
   <!--<a href="https://developer.mozilla.org/en-US/docs/Web/CSS" target="_blank"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" width="48" height="48" alt="CSS3"/></a>-->
   <!--<a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" width="48" height="48" alt="JavaScript"/></a>-->
-</p>
+<!--</p>
 
-
+<!--
 
 <p align="left">
   <img src="https://github-readme-stats.vercel.app/api?username=Arifcpp&show_icons=true&theme=react" alt="GitHub Stats" />
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Arifcpp&layout=compact&theme=react" alt="Top Languages" />
 </p>
+-->
